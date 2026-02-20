@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, #38bdf8, #020617 45%);
+  padding: 25px 60px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: #020617;
+  background: #38bdf8;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.hero-content {
+  margin-top: 120px;
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  line-height: 1.2;
+}
+
+.hero-content span {
+  color: #38bdf8;
+}
+
+.hero-content p {
+  margin: 20px 0 30px;
+  font-size: 18px;
+  color: #cbd5f5;
+}
+
+.cta {
+  display: inline-block;
+  padding: 14px 30px;
+  background: linear-gradient(135deg, #38bdf8, #22d3ee);
+  color: #020617;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+  color: #cbd5f5;
+}
+
+/* SERVICES */
+.services {
+  background: #020617;
+}
+
+.service-grid {
+  margin-top: 40px;
+}
+
+.card {
+  display: inline-block;
+  width: 240px;
+  padding: 30px;
+  margin: 15px;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  border-radius: 16px;
+  border: 1px solid #1e293b;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* WHY */
+.why ul {
+  list-style: none;
+  margin-top: 30px;
+}
+
+.why li {
+  margin: 12px 0;
+  font-size: 17px;
+}
+
+/* CTA */
+.cta-section {
+  background: linear-gradient(135deg, #020617, #0f172a);
+}
+
+/* CONTACT */
+.contact {
+  background: #020617;
+  color: #cbd5f5;
+}
+
+footer {
+  background: #000;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero {
+    padding: 25px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
